@@ -55,8 +55,7 @@ Navigate around obstacles
 Beat your high score!
 
 🚀 Quick Start
-Play Online
-Visit: https://your-username.github.io/snake-game
+
 Run Locally
 bash# Clone the repository
 git clone https://github.com/your-username/snake-game.git
